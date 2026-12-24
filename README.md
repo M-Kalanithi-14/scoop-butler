@@ -7,9 +7,11 @@ scoop install butler/alfred   # desktop app
 ```
 
 > [!WARNING]
-> **Update Butler 1.1.0 and older, and Alfred 1.2.2 and older.** They have faults that can lose data or, with `butler clone` and `butler pull` from a harmful folder, start foreign programs. Butler 1.2.0 and Alfred 1.3.0 repair them.
+> **Update Butler 1.1.0 and older, and Alfred 1.2.2 and older.** They have faults that can lose data or, with `butler clone` and `butler pull` from a harmful folder, start foreign programs. Butler 1.2.0 and Alfred 1.3.0 repair them, except one for shared folders: see below.
 >
 > Update: `scoop update`, then `scoop update butler alfred`. Details: https://m-kalanithi-14.github.io/butler/docs/releases.html
+>
+> **Use `butler clone` and `butler pull` only with shared folders where you trust every person who can change them (Butler 1.0.0 to 1.2.0).** A harmful shared folder can place files outside your project folder, or in the hidden `.butler` folder. This can start foreign programs on your computer. The next version of Butler will repair this.
 >
 > **Clinical profile, all versions up to Butler 1.2.0 and Alfred 1.3.0: the audit log misses some actions.** These leave no line: delete a tag or milestone, rename or change a branch, a merge that only moves the branch forward, pull, push and stash. Write them down by hand until a later version repairs this.
 >
