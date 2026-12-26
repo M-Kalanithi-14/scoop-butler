@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "description": "Alfred: the desktop app for Butler version control. Needs Microsoft Edge WebView2 (included in Windows 10 and 11).",
     "homepage": "https://m-kalanithi-14.github.io/butler/",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/M-Kalanithi-14/butler/releases/download/alfred-v1.3.0/Alfred_1.3.0_x64_en-US.msi",
-            "hash": "686af2b5a746c1fb1e128617050d9c3ffe35e307e1e127d0f7ea940c34b8df33",
+            "url": "https://github.com/M-Kalanithi-14/butler/releases/download/alfred-v1.3.1/Alfred_1.3.1_x64_en-US.msi",
+            "hash": "e1741ef57caea8445f856bc19db853dc55693b3a6d66146b06a61e2c0ab67bdb",
             "extract_dir": "PFiles\\Alfred"
         }
     },
@@ -19,7 +19,7 @@
     "notes": [
         "Update Alfred with `scoop update alfred`. Alfred's own updater installs a separate copy, so turn off its automatic check in Settings > Updates.",
         "",
-        "Older versions have faults that can lose data. Update both programs: scoop update butler alfred",
+        "Older versions have faults that can lose data or start foreign programs. Update both programs: scoop update butler alfred",
         "Details: https://m-kalanithi-14.github.io/butler/docs/releases.html"
     ],
     "checkver": {

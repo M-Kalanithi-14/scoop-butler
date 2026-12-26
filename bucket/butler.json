@@ -1,19 +1,19 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "Butler: version control for documents, data and research files (command line).",
     "homepage": "https://m-kalanithi-14.github.io/butler/",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/M-Kalanithi-14/butler/releases/download/v1.2.0/butler-1.2.0-windows-x64.exe#/butler.exe",
-            "hash": "14f760a24e3e6f40620bb61a4415b43aeb45ef3f0f4f008cfd09d2b0338343e9"
+            "url": "https://github.com/M-Kalanithi-14/butler/releases/download/v1.2.1/butler-1.2.1-windows-x64.exe#/butler.exe",
+            "hash": "99aa4df8e36899e5d9fd352284a42f82b1a30fea4f38799e0a3c353b48333fd3"
         }
     },
     "bin": "butler.exe",
     "notes": [
         "Turn off Butler's own update check if you update with Scoop: butler config set update.auto_check false",
         "",
-        "Older versions have faults that can lose data. Update both programs: scoop update butler alfred",
+        "Older versions have faults that can lose data or start foreign programs. Update both programs: scoop update butler alfred",
         "Details: https://m-kalanithi-14.github.io/butler/docs/releases.html"
     ],
     "checkver": {
